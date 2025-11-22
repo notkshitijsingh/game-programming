@@ -1,0 +1,10 @@
+^C:\USERS\CHAHA\DESKTOP\GAME\MINI_ENGINE\BUILD\CMAKEFILES\DE471E2A7003B1E05D300376CD968917\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/chaha/Desktop/game/mini_engine -BC:/Users/chaha/Desktop/game/mini_engine/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/chaha/Desktop/game/mini_engine/build/MiniEngine.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

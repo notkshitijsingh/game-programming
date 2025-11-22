@@ -1,0 +1,408 @@
+Detecting compiler hash for triplet x64-windows...
+A suitable version of powershell-core was not found (required v7.5.3).
+Downloading https://github.com/PowerShell/PowerShell/releases/download/v7.5.3/PowerShell-7.5.3-win-x64.zip -> PowerShell-7.5.3-win-x64.zip
+Successfully downloaded PowerShell-7.5.3-win-x64.zip
+Extracting powershell-core...
+A suitable version of 7zip was not found (required v25.1.0).
+Downloading https://github.com/ip7z/7zip/releases/download/25.01/7z2501.exe -> 7z2501.7z.exe
+Successfully downloaded 7z2501.7z.exe
+Extracting 7zip...
+A suitable version of 7zr was not found (required v25.1.0).
+Downloading https://github.com/ip7z/7zip/releases/download/25.01/7zr.exe -> 7d84fcad-7zr.exe
+Successfully downloaded 7d84fcad-7zr.exe
+Compiler found: C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe
+The following packages will be built and installed:
+  * brotli:x64-windows@1.2.0
+  * bzip2[core,tool]:x64-windows@1.0.8#6
+  * egl-registry:x64-windows@2024-01-25
+  * freetype[brotli,bzip2,core,png,zlib]:x64-windows@2.13.3
+  * imgui:x64-windows@1.91.9
+    imgui-sfml:x64-windows@3.0#2
+  * libflac[core,stack-protector]:x64-windows@1.5.0
+  * libogg:x64-windows@1.3.6#1
+  * libpng:x64-windows@1.6.50
+  * libvorbis:x64-windows@1.3.7#4
+  * miniaudio:x64-windows@0.11.23
+  * opengl:x64-windows@2022-12-04#3
+  * opengl-registry:x64-windows@2024-02-10#1
+    sfml[audio,core,graphics,network,window]:x64-windows@3.0.2
+  * stb:x64-windows@2024-07-29#1
+  * vcpkg-cmake:x64-windows@2024-04-23
+  * vcpkg-cmake-config:x64-windows@2024-05-23
+  * zlib:x64-windows@1.3.1
+Additional packages (*) will be modified to complete this operation.
+Restored 0 package(s) from C:\Users\chaha\AppData\Local\vcpkg\archives in 487 us. Use --debug to see more details.
+Installing 1/18 vcpkg-cmake-config:x64-windows@2024-05-23...
+Building vcpkg-cmake-config:x64-windows@2024-05-23...
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/vcpkg-cmake-config_x64-windows/share/vcpkg-cmake-config/vcpkg_cmake_config_fixup.cmake
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/vcpkg-cmake-config_x64-windows/share/vcpkg-cmake-config/vcpkg-port-config.cmake
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/vcpkg-cmake-config_x64-windows/share/vcpkg-cmake-config/copyright
+-- Skipping post-build validation due to VCPKG_POLICY_EMPTY_PACKAGE
+Starting submission of vcpkg-cmake-config:x64-windows@2024-05-23 to 1 binary cache(s) in the background
+Elapsed time to handle vcpkg-cmake-config:x64-windows: 233 ms
+vcpkg-cmake-config:x64-windows package ABI: 52cc1c8117cb06fce3a2f5a70f786e83f9c1d8e3af47435336b7e8c4ee4071eb
+Installing 2/18 vcpkg-cmake:x64-windows@2024-04-23...
+Building vcpkg-cmake:x64-windows@2024-04-23...
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/vcpkg-cmake_x64-windows/share/vcpkg-cmake/vcpkg_cmake_configure.cmake
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/vcpkg-cmake_x64-windows/share/vcpkg-cmake/vcpkg_cmake_build.cmake
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/vcpkg-cmake_x64-windows/share/vcpkg-cmake/vcpkg_cmake_install.cmake
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/vcpkg-cmake_x64-windows/share/vcpkg-cmake/vcpkg-port-config.cmake
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/vcpkg-cmake_x64-windows/share/vcpkg-cmake/copyright
+-- Performing post-build validation
+Starting submission of vcpkg-cmake:x64-windows@2024-04-23 to 1 binary cache(s) in the background
+Elapsed time to handle vcpkg-cmake:x64-windows: 149 ms
+vcpkg-cmake:x64-windows package ABI: 8d5f2119f0b737d2e5b710e6dc00a83ad80d62f913e2f224450ad0ee653777fa
+Completed submission of vcpkg-cmake-config:x64-windows@2024-05-23 to 1 binary cache(s) in 74 ms
+Installing 3/18 egl-registry:x64-windows@2024-01-25...
+Building egl-registry:x64-windows@2024-01-25...
+Downloading https://github.com/KhronosGroup/EGL-Registry/archive/7db3005d4c2cb439f129a0adc931f3274f9019e6.tar.gz -> KhronosGroup-EGL-Registry-7db3005d4c2cb439f129a0adc931f3274f9019e6.tar.gz
+Successfully downloaded KhronosGroup-EGL-Registry-7db3005d4c2cb439f129a0adc931f3274f9019e6.tar.gz
+-- Extracting source C:/Users/chaha/Desktop/game/dev/vcpkg/downloads/KhronosGroup-EGL-Registry-7db3005d4c2cb439f129a0adc931f3274f9019e6.tar.gz
+-- Using source at C:/Users/chaha/Desktop/game/dev/vcpkg/buildtrees/egl-registry/src/274f9019e6-49d6bdb34a.clean
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/egl-registry_x64-windows/share/egl-registry/copyright
+-- Performing post-build validation
+Starting submission of egl-registry:x64-windows@2024-01-25 to 1 binary cache(s) in the background
+Elapsed time to handle egl-registry:x64-windows: 4 s
+egl-registry:x64-windows package ABI: f657f2780083c8f532596be9ff7d33cf3d2d62644b0a94626af98929cc3dcba7
+Completed submission of vcpkg-cmake:x64-windows@2024-04-23 to 1 binary cache(s) in 60 ms
+Installing 4/18 opengl-registry:x64-windows@2024-02-10#1...
+Building opengl-registry:x64-windows@2024-02-10#1...
+Downloading https://github.com/KhronosGroup/OpenGL-Registry/archive/3530768138c5ba3dfbb2c43c830493f632f7ea33.tar.gz -> KhronosGroup-OpenGL-Registry-3530768138c5ba3dfbb2c43c830493f632f7ea33.tar.gz
+Successfully downloaded KhronosGroup-OpenGL-Registry-3530768138c5ba3dfbb2c43c830493f632f7ea33.tar.gz
+-- Extracting source C:/Users/chaha/Desktop/game/dev/vcpkg/downloads/KhronosGroup-OpenGL-Registry-3530768138c5ba3dfbb2c43c830493f632f7ea33.tar.gz
+-- Using source at C:/Users/chaha/Desktop/game/dev/vcpkg/buildtrees/opengl-registry/src/f632f7ea33-4952f9ace9.clean
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/opengl-registry_x64-windows/share/opengl-registry/copyright
+-- Performing post-build validation
+Starting submission of opengl-registry:x64-windows@2024-02-10#1 to 1 binary cache(s) in the background
+Elapsed time to handle opengl-registry:x64-windows: 18 s
+opengl-registry:x64-windows package ABI: 526be9ec9d808350d52e50fb4ce8aa8043da527b959db32b32ac91f9ce3485f5
+Completed submission of egl-registry:x64-windows@2024-01-25 to 1 binary cache(s) in 89.2 ms
+Installing 5/18 opengl:x64-windows@2022-12-04#3...
+Building opengl:x64-windows@2022-12-04#3...
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/opengl_x64-windows/include/GL/gl.h
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/opengl_x64-windows/include/GL/glu.h
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/opengl_x64-windows/lib/OpenGL32.Lib
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/opengl_x64-windows/lib/GlU32.Lib
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/opengl_x64-windows/debug/lib/OpenGL32.Lib
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/opengl_x64-windows/debug/lib/GlU32.Lib
+-- Fixing pkgconfig file: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/opengl_x64-windows/lib/pkgconfig/glu.pc
+-- Fixing pkgconfig file: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/opengl_x64-windows/lib/pkgconfig/opengl.pc
+Downloading msys2-mingw-w64-x86_64-pkgconf-1~2.4.3-1-any.pkg.tar.zst, trying https://mirror.msys2.org/mingw/mingw64/mingw-w64-x86_64-pkgconf-1~2.4.3-1-any.pkg.tar.zst
+Successfully downloaded msys2-mingw-w64-x86_64-pkgconf-1~2.4.3-1-any.pkg.tar.zst
+Downloading msys2-msys2-runtime-3.6.2-2-x86_64.pkg.tar.zst, trying https://mirror.msys2.org/msys/x86_64/msys2-runtime-3.6.2-2-x86_64.pkg.tar.zst
+Successfully downloaded msys2-msys2-runtime-3.6.2-2-x86_64.pkg.tar.zst
+-- Using msys root at C:/Users/chaha/Desktop/game/dev/vcpkg/downloads/tools/msys2/9272adbcaf19caef
+-- Fixing pkgconfig file: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/opengl_x64-windows/debug/lib/pkgconfig/glu.pc
+-- Fixing pkgconfig file: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/opengl_x64-windows/debug/lib/pkgconfig/opengl.pc
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/opengl_x64-windows/share/opengl/usage
+-- Performing post-build validation
+Starting submission of opengl:x64-windows@2022-12-04#3 to 1 binary cache(s) in the background
+Elapsed time to handle opengl:x64-windows: 11 s
+opengl:x64-windows package ABI: 9480495147fbd31f8acc49f98d5b82b8bebea732b901ed120fd865690369f913
+Completed submission of opengl-registry:x64-windows@2024-02-10#1 to 1 binary cache(s) in 601 ms
+Installing 6/18 stb:x64-windows@2024-07-29#1...
+Building stb:x64-windows@2024-07-29#1...
+Downloading https://github.com/nothings/stb/archive/f75e8d1cad7d90d72ef7a4661f1b994ef78b4e31.tar.gz -> nothings-stb-f75e8d1cad7d90d72ef7a4661f1b994ef78b4e31.tar.gz
+Successfully downloaded nothings-stb-f75e8d1cad7d90d72ef7a4661f1b994ef78b4e31.tar.gz
+-- Extracting source C:/Users/chaha/Desktop/game/dev/vcpkg/downloads/nothings-stb-f75e8d1cad7d90d72ef7a4661f1b994ef78b4e31.tar.gz
+-- Using source at C:/Users/chaha/Desktop/game/dev/vcpkg/buildtrees/stb/src/4ef78b4e31-bf024d35de.clean
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/stb_x64-windows/share/stb/FindStb.cmake
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/stb_x64-windows/share/stb/vcpkg-cmake-wrapper.cmake
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/stb_x64-windows/share/stb/usage
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/stb_x64-windows/share/stb/copyright
+-- Performing post-build validation
+Starting submission of stb:x64-windows@2024-07-29#1 to 1 binary cache(s) in the background
+Elapsed time to handle stb:x64-windows: 5.7 s
+stb:x64-windows package ABI: 32c780283fac3e2daacb98d21136588de0644a3ee910bdd5e18dfdb28289ed98
+Completed submission of opengl:x64-windows@2022-12-04#3 to 1 binary cache(s) in 62.4 ms
+Installing 7/18 zlib:x64-windows@1.3.1...
+Building zlib:x64-windows@1.3.1...
+Downloading https://github.com/madler/zlib/archive/v1.3.1.tar.gz -> madler-zlib-v1.3.1.tar.gz
+Successfully downloaded madler-zlib-v1.3.1.tar.gz
+-- Extracting source C:/Users/chaha/Desktop/game/dev/vcpkg/downloads/madler-zlib-v1.3.1.tar.gz
+-- Applying patch 0001-Prevent-invalid-inclusions-when-HAVE_-is-set-to-0.patch
+-- Applying patch 0002-build-static-or-shared-not-both.patch
+-- Applying patch 0003-android-and-mingw-fixes.patch
+-- Using source at C:/Users/chaha/Desktop/game/dev/vcpkg/buildtrees/zlib/src/v1.3.1-2e5db616bf.clean
+-- Configuring x64-windows
+-- Building x64-windows-dbg
+-- Building x64-windows-rel
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/zlib_x64-windows/share/zlib/vcpkg-cmake-wrapper.cmake
+-- Fixing pkgconfig file: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/zlib_x64-windows/lib/pkgconfig/zlib.pc
+-- Using cached msys2-mingw-w64-x86_64-pkgconf-1~2.4.3-1-any.pkg.tar.zst
+-- Using cached msys2-msys2-runtime-3.6.2-2-x86_64.pkg.tar.zst
+-- Using msys root at C:/Users/chaha/Desktop/game/dev/vcpkg/downloads/tools/msys2/9272adbcaf19caef
+-- Fixing pkgconfig file: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/zlib_x64-windows/debug/lib/pkgconfig/zlib.pc
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/zlib_x64-windows/share/zlib/copyright
+-- Performing post-build validation
+Starting submission of zlib:x64-windows@1.3.1 to 1 binary cache(s) in the background
+Elapsed time to handle zlib:x64-windows: 12 s
+zlib:x64-windows package ABI: 5e867b6c0ea15de086dbf1035efda0cfabdced1fbc0b0c48dbefeaf60489dc60
+Completed submission of stb:x64-windows@2024-07-29#1 to 1 binary cache(s) in 131 ms
+Installing 8/18 libpng:x64-windows@1.6.50...
+Building libpng:x64-windows@1.6.50...
+Downloading https://github.com/pnggroup/libpng/archive/v1.6.50.tar.gz -> pnggroup-libpng-v1.6.50.tar.gz
+Successfully downloaded pnggroup-libpng-v1.6.50.tar.gz
+-- Extracting source C:/Users/chaha/Desktop/game/dev/vcpkg/downloads/pnggroup-libpng-v1.6.50.tar.gz
+-- Applying patch cmake.patch
+-- Using source at C:/Users/chaha/Desktop/game/dev/vcpkg/buildtrees/libpng/src/v1.6.50-13b6aa9451.clean
+-- Configuring x64-windows
+-- Building x64-windows-dbg
+-- Building x64-windows-rel
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/libpng_x64-windows/share/png/vcpkg-cmake-wrapper.cmake
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/libpng_x64-windows/share/libpng/libpng-config.cmake
+-- Fixing pkgconfig file: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/libpng_x64-windows/lib/pkgconfig/libpng16.pc
+-- Using cached msys2-mingw-w64-x86_64-pkgconf-1~2.4.3-1-any.pkg.tar.zst
+-- Using cached msys2-msys2-runtime-3.6.2-2-x86_64.pkg.tar.zst
+-- Using msys root at C:/Users/chaha/Desktop/game/dev/vcpkg/downloads/tools/msys2/9272adbcaf19caef
+-- Fixing pkgconfig file: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/libpng_x64-windows/debug/lib/pkgconfig/libpng16.pc
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/libpng_x64-windows/debug/lib/pkgconfig/libpng.pc
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/libpng_x64-windows/lib/pkgconfig/libpng.pc
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/libpng_x64-windows/share/libpng/usage
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/libpng_x64-windows/share/libpng/copyright
+-- Performing post-build validation
+Starting submission of libpng:x64-windows@1.6.50 to 1 binary cache(s) in the background
+Elapsed time to handle libpng:x64-windows: 13 s
+libpng:x64-windows package ABI: 3a27fb0eb8275f1566d6f9424f8129bd333889cf86a87de57082b7c7cd2de29c
+Completed submission of zlib:x64-windows@1.3.1 to 1 binary cache(s) in 186 ms
+Installing 9/18 bzip2[core,tool]:x64-windows@1.0.8#6...
+Building bzip2[core,tool]:x64-windows@1.0.8#6...
+Downloading bzip2-1.0.8.tar.gz, trying https://sourceware.org/pub/bzip2/bzip2-1.0.8.tar.gz
+Successfully downloaded bzip2-1.0.8.tar.gz
+-- Extracting source C:/Users/chaha/Desktop/game/dev/vcpkg/downloads/bzip2-1.0.8.tar.gz
+-- Applying patch fix-import-export-macros.patch
+-- Using source at C:/Users/chaha/Desktop/game/dev/vcpkg/buildtrees/bzip2/src/bzip2-1-336d4794a3.clean
+-- Configuring x64-windows
+-- Building x64-windows-dbg
+-- Building x64-windows-rel
+-- Fixing pkgconfig file: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/bzip2_x64-windows/lib/pkgconfig/bzip2.pc
+-- Using cached msys2-mingw-w64-x86_64-pkgconf-1~2.4.3-1-any.pkg.tar.zst
+-- Using cached msys2-msys2-runtime-3.6.2-2-x86_64.pkg.tar.zst
+-- Using msys root at C:/Users/chaha/Desktop/game/dev/vcpkg/downloads/tools/msys2/9272adbcaf19caef
+-- Fixing pkgconfig file: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/bzip2_x64-windows/debug/lib/pkgconfig/bzip2.pc
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/bzip2_x64-windows/share/bzip2/copyright
+-- Performing post-build validation
+Starting submission of bzip2[core,tool]:x64-windows@1.0.8#6 to 1 binary cache(s) in the background
+Elapsed time to handle bzip2:x64-windows: 12 s
+bzip2:x64-windows package ABI: c8957f434d8ad6793b09ad516f54981887e8c110daaf184603a3ae00a2f5b957
+Completed submission of libpng:x64-windows@1.6.50 to 1 binary cache(s) in 214 ms
+Installing 10/18 brotli:x64-windows@1.2.0...
+Building brotli:x64-windows@1.2.0...
+Downloading https://github.com/google/brotli/archive/v1.2.0.tar.gz -> google-brotli-v1.2.0.tar.gz
+Successfully downloaded google-brotli-v1.2.0.tar.gz
+-- Extracting source C:/Users/chaha/Desktop/game/dev/vcpkg/downloads/google-brotli-v1.2.0.tar.gz
+-- Applying patch install.patch
+-- Applying patch pkgconfig.patch
+-- Using source at C:/Users/chaha/Desktop/game/dev/vcpkg/buildtrees/brotli/src/v1.2.0-7af7ca71ad.clean
+-- Configuring x64-windows
+-- Building x64-windows-dbg
+-- Building x64-windows-rel
+-- Fixing pkgconfig file: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/brotli_x64-windows/lib/pkgconfig/libbrotlicommon.pc
+-- Fixing pkgconfig file: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/brotli_x64-windows/lib/pkgconfig/libbrotlidec.pc
+-- Fixing pkgconfig file: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/brotli_x64-windows/lib/pkgconfig/libbrotlienc.pc
+-- Using cached msys2-mingw-w64-x86_64-pkgconf-1~2.4.3-1-any.pkg.tar.zst
+-- Using cached msys2-msys2-runtime-3.6.2-2-x86_64.pkg.tar.zst
+-- Using msys root at C:/Users/chaha/Desktop/game/dev/vcpkg/downloads/tools/msys2/9272adbcaf19caef
+-- Fixing pkgconfig file: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/brotli_x64-windows/debug/lib/pkgconfig/libbrotlicommon.pc
+-- Fixing pkgconfig file: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/brotli_x64-windows/debug/lib/pkgconfig/libbrotlidec.pc
+-- Fixing pkgconfig file: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/brotli_x64-windows/debug/lib/pkgconfig/libbrotlienc.pc
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/brotli_x64-windows/share/brotli/usage
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/brotli_x64-windows/share/brotli/copyright
+-- Performing post-build validation
+Starting submission of brotli:x64-windows@1.2.0 to 1 binary cache(s) in the background
+Elapsed time to handle brotli:x64-windows: 23 s
+brotli:x64-windows package ABI: 54525dc43e30fe794b979ee0773d7e561064048cdf16369acedd608a89d63c92
+Completed submission of bzip2[core,tool]:x64-windows@1.0.8#6 to 1 binary cache(s) in 162 ms
+Installing 11/18 freetype[brotli,bzip2,core,png,zlib]:x64-windows@2.13.3...
+Building freetype[brotli,bzip2,core,png,zlib]:x64-windows@2.13.3...
+Downloading https://gitlab.freedesktop.org//freetype/freetype/-/archive/VER-2-13-3/freetype-VER-2-13-3.tar.gz -> freetype-freetype-VER-2-13-3.tar.gz
+Successfully downloaded freetype-freetype-VER-2-13-3.tar.gz
+-- Extracting source C:/Users/chaha/Desktop/game/dev/vcpkg/downloads/freetype-freetype-VER-2-13-3.tar.gz
+-- Applying patch 0003-Fix-UWP.patch
+-- Applying patch brotli-static.patch
+-- Applying patch bzip2.patch
+-- Applying patch fix-exports.patch
+-- Using source at C:/Users/chaha/Desktop/game/dev/vcpkg/buildtrees/freetype/src/VER-2-13-3-8b423a038b.clean
+-- Configuring x64-windows
+-- Building x64-windows-dbg
+-- Building x64-windows-rel
+-- Fixing pkgconfig file: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/freetype_x64-windows/lib/pkgconfig/freetype2.pc
+-- Using cached msys2-mingw-w64-x86_64-pkgconf-1~2.4.3-1-any.pkg.tar.zst
+-- Using cached msys2-msys2-runtime-3.6.2-2-x86_64.pkg.tar.zst
+-- Using msys root at C:/Users/chaha/Desktop/game/dev/vcpkg/downloads/tools/msys2/9272adbcaf19caef
+-- Fixing pkgconfig file: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/freetype_x64-windows/debug/lib/pkgconfig/freetype2.pc
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/freetype_x64-windows/share/freetype/usage
+-- Performing post-build validation
+Starting submission of freetype[brotli,bzip2,core,png,zlib]:x64-windows@2.13.3 to 1 binary cache(s) in the background
+Elapsed time to handle freetype:x64-windows: 18 s
+freetype:x64-windows package ABI: 41ca34d22ee00735a62d7fb3ee12368f3afad70af691530b82ae4eb0b4c1d3dd
+Completed submission of brotli:x64-windows@1.2.0 to 1 binary cache(s) in 366 ms
+Installing 12/18 miniaudio:x64-windows@0.11.23...
+Building miniaudio:x64-windows@0.11.23...
+Downloading https://github.com/mackron/miniaudio/archive/0.11.23.tar.gz -> mackron-miniaudio-0.11.23.tar.gz
+Successfully downloaded mackron-miniaudio-0.11.23.tar.gz
+-- Extracting source C:/Users/chaha/Desktop/game/dev/vcpkg/downloads/mackron-miniaudio-0.11.23.tar.gz
+-- Using source at C:/Users/chaha/Desktop/game/dev/vcpkg/buildtrees/miniaudio/src/0.11.23-fcc418cb79.clean
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/miniaudio_x64-windows/include/miniaudio.h
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/miniaudio_x64-windows/share/miniaudio/copyright
+-- Performing post-build validation
+Starting submission of miniaudio:x64-windows@0.11.23 to 1 binary cache(s) in the background
+Elapsed time to handle miniaudio:x64-windows: 5.1 s
+miniaudio:x64-windows package ABI: e7f92c3bd394ed6c6e35575609feac15598c823a9a59a8183a1b6722e717cd2c
+Completed submission of freetype[brotli,bzip2,core,png,zlib]:x64-windows@2.13.3 to 1 binary cache(s) in 679 ms
+Installing 13/18 libogg:x64-windows@1.3.6#1...
+Building libogg:x64-windows@1.3.6#1...
+Downloading https://github.com/xiph/ogg/archive/v1.3.6.tar.gz -> xiph-ogg-v1.3.6.tar.gz
+Successfully downloaded xiph-ogg-v1.3.6.tar.gz
+-- Extracting source C:/Users/chaha/Desktop/game/dev/vcpkg/downloads/xiph-ogg-v1.3.6.tar.gz
+-- Using source at C:/Users/chaha/Desktop/game/dev/vcpkg/buildtrees/libogg/src/v1.3.6-4ad11a7327.clean
+-- Configuring x64-windows
+-- Building x64-windows-dbg
+-- Building x64-windows-rel
+-- Fixing pkgconfig file: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/libogg_x64-windows/lib/pkgconfig/ogg.pc
+-- Using cached msys2-mingw-w64-x86_64-pkgconf-1~2.4.3-1-any.pkg.tar.zst
+-- Using cached msys2-msys2-runtime-3.6.2-2-x86_64.pkg.tar.zst
+-- Using msys root at C:/Users/chaha/Desktop/game/dev/vcpkg/downloads/tools/msys2/9272adbcaf19caef
+-- Fixing pkgconfig file: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/libogg_x64-windows/debug/lib/pkgconfig/ogg.pc
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/libogg_x64-windows/share/libogg/copyright
+-- Performing post-build validation
+Starting submission of libogg:x64-windows@1.3.6#1 to 1 binary cache(s) in the background
+Elapsed time to handle libogg:x64-windows: 17 s
+libogg:x64-windows package ABI: 24c15565c01e03378df3a95de2bb07464aeb787eae629c48250b8d75c0b9a306
+Completed submission of miniaudio:x64-windows@0.11.23 to 1 binary cache(s) in 537 ms
+Installing 14/18 libvorbis:x64-windows@1.3.7#4...
+Building libvorbis:x64-windows@1.3.7#4...
+Downloading https://github.com/xiph/vorbis/archive/v1.3.7.tar.gz -> xiph-vorbis-v1.3.7.tar.gz
+Successfully downloaded xiph-vorbis-v1.3.7.tar.gz
+-- Extracting source C:/Users/chaha/Desktop/game/dev/vcpkg/downloads/xiph-vorbis-v1.3.7.tar.gz
+-- Applying patch 0001-Dont-export-vorbisenc-functions.patch
+-- Applying patch 0002-Fixup-pkgconfig-libs.patch
+-- Applying patch 0003-def-mingw-compat.patch
+-- Applying patch 0004-ogg-find-dependency.patch
+-- Using source at C:/Users/chaha/Desktop/game/dev/vcpkg/buildtrees/libvorbis/src/v1.3.7-c32164610e.clean
+-- Configuring x64-windows
+-- Building x64-windows-dbg
+-- Building x64-windows-rel
+-- Fixing pkgconfig file: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/libvorbis_x64-windows/lib/pkgconfig/vorbis.pc
+-- Fixing pkgconfig file: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/libvorbis_x64-windows/lib/pkgconfig/vorbisenc.pc
+-- Fixing pkgconfig file: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/libvorbis_x64-windows/lib/pkgconfig/vorbisfile.pc
+-- Using cached msys2-mingw-w64-x86_64-pkgconf-1~2.4.3-1-any.pkg.tar.zst
+-- Using cached msys2-msys2-runtime-3.6.2-2-x86_64.pkg.tar.zst
+-- Using msys root at C:/Users/chaha/Desktop/game/dev/vcpkg/downloads/tools/msys2/9272adbcaf19caef
+-- Fixing pkgconfig file: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/libvorbis_x64-windows/debug/lib/pkgconfig/vorbis.pc
+-- Fixing pkgconfig file: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/libvorbis_x64-windows/debug/lib/pkgconfig/vorbisenc.pc
+-- Fixing pkgconfig file: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/libvorbis_x64-windows/debug/lib/pkgconfig/vorbisfile.pc
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/libvorbis_x64-windows/share/libvorbis/usage
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/libvorbis_x64-windows/share/libvorbis/copyright
+-- Performing post-build validation
+Starting submission of libvorbis:x64-windows@1.3.7#4 to 1 binary cache(s) in the background
+Elapsed time to handle libvorbis:x64-windows: 13 s
+libvorbis:x64-windows package ABI: 3392963a6bda86e7724a74acb295263f5291ab53c609d8b99dabd68ead12a2b1
+Completed submission of libogg:x64-windows@1.3.6#1 to 1 binary cache(s) in 126 ms
+Installing 15/18 libflac[core,stack-protector]:x64-windows@1.5.0...
+Building libflac[core,stack-protector]:x64-windows@1.5.0...
+Downloading https://github.com/xiph/flac/archive/1.5.0.tar.gz -> xiph-flac-1.5.0.tar.gz
+Successfully downloaded xiph-flac-1.5.0.tar.gz
+-- Extracting source C:/Users/chaha/Desktop/game/dev/vcpkg/downloads/xiph-flac-1.5.0.tar.gz
+-- Applying patch android-cmake.diff
+-- Applying patch fix-compile-options.patch
+-- Applying patch fix-find-threads.patch
+-- Using source at C:/Users/chaha/Desktop/game/dev/vcpkg/buildtrees/libflac/src/1.5.0-5ec0185c23.clean
+-- Configuring x64-windows
+-- Building x64-windows-dbg
+-- Building x64-windows-rel
+-- Fixing pkgconfig file: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/libflac_x64-windows/lib/pkgconfig/flac++.pc
+-- Fixing pkgconfig file: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/libflac_x64-windows/lib/pkgconfig/flac.pc
+-- Using cached msys2-mingw-w64-x86_64-pkgconf-1~2.4.3-1-any.pkg.tar.zst
+-- Using cached msys2-msys2-runtime-3.6.2-2-x86_64.pkg.tar.zst
+-- Using msys root at C:/Users/chaha/Desktop/game/dev/vcpkg/downloads/tools/msys2/9272adbcaf19caef
+-- Fixing pkgconfig file: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/libflac_x64-windows/debug/lib/pkgconfig/flac++.pc
+-- Fixing pkgconfig file: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/libflac_x64-windows/debug/lib/pkgconfig/flac.pc
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/libflac_x64-windows/share/libflac/copyright
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/libflac_x64-windows/share/libflac/usage
+-- Performing post-build validation
+Starting submission of libflac[core,stack-protector]:x64-windows@1.5.0 to 1 binary cache(s) in the background
+Elapsed time to handle libflac:x64-windows: 29 s
+libflac:x64-windows package ABI: 19bd56a23aff685fddacfd2f535085c5eeadf60ecccc31a4a0b9dceec485b36e
+Completed submission of libvorbis:x64-windows@1.3.7#4 to 1 binary cache(s) in 251 ms
+Installing 16/18 sfml[audio,core,graphics,network,window]:x64-windows@3.0.2...
+Building sfml[audio,core,graphics,network,window]:x64-windows@3.0.2...
+Downloading https://github.com/SFML/SFML/archive/3.0.2.tar.gz -> SFML-SFML-3.0.2.tar.gz
+Successfully downloaded SFML-SFML-3.0.2.tar.gz
+-- Extracting source C:/Users/chaha/Desktop/game/dev/vcpkg/downloads/SFML-SFML-3.0.2.tar.gz
+-- Applying patch 01-fix-dependency-resolve.patch
+-- Applying patch 03-fix-android-install-path.patch
+-- Using source at C:/Users/chaha/Desktop/game/dev/vcpkg/buildtrees/sfml/src/3.0.2-1655203d87.clean
+-- Configuring x64-windows
+-- Building x64-windows-dbg
+-- Building x64-windows-rel
+-- Using cached msys2-mingw-w64-x86_64-pkgconf-1~2.4.3-1-any.pkg.tar.zst
+-- Using cached msys2-msys2-runtime-3.6.2-2-x86_64.pkg.tar.zst
+-- Using msys root at C:/Users/chaha/Desktop/game/dev/vcpkg/downloads/tools/msys2/9272adbcaf19caef
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/sfml_x64-windows/share/sfml/copyright
+-- Performing post-build validation
+Starting submission of sfml[audio,core,graphics,network,window]:x64-windows@3.0.2 to 1 binary cache(s) in the background
+Elapsed time to handle sfml:x64-windows: 1.2 min
+sfml:x64-windows package ABI: ad45174cc809e69ea4fa4e32d0fc733983af89296e80b7c79dbea28c2167a60f
+Completed submission of libflac[core,stack-protector]:x64-windows@1.5.0 to 1 binary cache(s) in 309 ms
+Installing 17/18 imgui:x64-windows@1.91.9...
+Building imgui:x64-windows@1.91.9...
+-- Note: imgui only supports static library linkage. Building static library.
+Downloading https://github.com/ocornut/imgui/archive/v1.91.9.tar.gz -> ocornut-imgui-v1.91.9.tar.gz
+Successfully downloaded ocornut-imgui-v1.91.9.tar.gz
+-- Extracting source C:/Users/chaha/Desktop/game/dev/vcpkg/downloads/ocornut-imgui-v1.91.9.tar.gz
+-- Using source at C:/Users/chaha/Desktop/game/dev/vcpkg/buildtrees/imgui/src/v1.91.9-afb09617a6.clean
+-- Configuring x64-windows
+-- Building x64-windows-dbg
+-- Building x64-windows-rel
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/imgui_x64-windows/share/imgui/copyright
+-- Performing post-build validation
+Starting submission of imgui:x64-windows@1.91.9 to 1 binary cache(s) in the background
+Elapsed time to handle imgui:x64-windows: 17 s
+imgui:x64-windows package ABI: 78112f20d18b5278fdc600d4d7ef089ae8f55bba6bf7b49603faa8251c1ef5d7
+Completed submission of sfml[audio,core,graphics,network,window]:x64-windows@3.0.2 to 1 binary cache(s) in 2.2 s
+Installing 18/18 imgui-sfml:x64-windows@3.0#2...
+Building imgui-sfml:x64-windows@3.0#2...
+-- Note: imgui-sfml only supports static library linkage. Building static library.
+Downloading https://github.com/sfml/imgui-sfml/archive/v3.0.tar.gz -> sfml-imgui-sfml-v3.0.tar.gz
+Successfully downloaded sfml-imgui-sfml-v3.0.tar.gz
+-- Extracting source C:/Users/chaha/Desktop/game/dev/vcpkg/downloads/sfml-imgui-sfml-v3.0.tar.gz
+-- Applying patch 0001-fix_find_package.patch
+-- Using source at C:/Users/chaha/Desktop/game/dev/vcpkg/buildtrees/imgui-sfml/src/v3.0-5d9df4bc2a.clean
+-- Configuring x64-windows
+-- Building x64-windows-dbg
+-- Building x64-windows-rel
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/imgui-sfml_x64-windows/share/imgui-sfml/copyright
+-- Installing: C:/Users/chaha/Desktop/game/dev/vcpkg/packages/imgui-sfml_x64-windows/share/imgui-sfml/usage
+-- Performing post-build validation
+Starting submission of imgui-sfml:x64-windows@3.0#2 to 1 binary cache(s) in the background
+Elapsed time to handle imgui-sfml:x64-windows: 9.1 s
+imgui-sfml:x64-windows package ABI: 41cf057e60cec158d66ba4ace485262fc2f3c164d4291fba791f5d1a990ac286
+Installed contents are licensed to you by owners. Microsoft is not responsible for, nor does it grant any licenses to, third-party packages.
+Some packages did not declare an SPDX license. Check the `copyright` file for each package for more information about their licensing.
+Packages installed in this vcpkg installation declare the following licenses:
+(FTL OR GPL-2.0-or-later)
+(MIT OR CC-PDDC)
+(Unlicense OR MIT-0)
+BSD-3-Clause
+MIT
+Zlib
+bzip2-1.0.6
+libpng-2.0
+The package sfml provides CMake targets:
+
+    find_package(SFML COMPONENTS Network Graphics Window Audio System CONFIG REQUIRED)
+    target_link_libraries(main PRIVATE SFML::Network SFML::Graphics SFML::Window SFML::Audio SFML::System)
+
+    # If you want SFML to provide an implementation of main():
+    target_link_libraries(main PRIVATE SFML::Main)
+
+imgui-sfml provides CMake targets:
+
+    find_package(ImGui-SFML CONFIG REQUIRED)
+    target_link_libraries(main PRIVATE ImGui-SFML::ImGui-SFML)
+
+Completed submission of imgui:x64-windows@1.91.9 to 1 binary cache(s) in 1.2 s
+Waiting for 1 remaining binary cache submissions...
+Completed submission of imgui-sfml:x64-windows@3.0#2 to 1 binary cache(s) in 262 ms (1/1)
+All requested installations completed successfully in: 4.7 min

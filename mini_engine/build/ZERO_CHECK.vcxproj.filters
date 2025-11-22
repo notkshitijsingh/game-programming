@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\chaha\Desktop\game\mini_engine\build\CMakeFiles\de471e2a7003b1e05d300376cd968917\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{F65D0F68-FAB7-3F61-B8AA-7016697AF53F}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

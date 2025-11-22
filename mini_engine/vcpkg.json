@@ -1,0 +1,8 @@
+{
+  "name": "mini-engine",
+  "version-string": "0.1.0",
+  "dependencies": [
+    "sfml",
+    "imgui-sfml"
+  ]
+}
